@@ -3,9 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Menu | Casa Noble Catering</title>
-<meta name="description" content="Browse the Casa Noble catering menu: Filipino, French, Asian and American appetizers, mains, sides and desserts.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23465A1D'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%23EFA52C' font-family='serif'%3EC%3C/text%3E%3C/svg%3E">
+<title>Request a Quote | Casa Noble Catering</title>
+<meta name="description" content="Request a catering quote from Casa Noble. Tell us your event date, guest count and cuisine and get a custom menu and price within one business day.">
+<link rel="icon" href="7ee36b4f-c8ff-45fc-8a92-c2e8ba48b9c0.png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#465A1D">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -36,7 +38,12 @@ section{padding:96px 0}
 header{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
 .logo{font-family:var(--serif);font-size:1.7rem;font-weight:600;text-decoration:none;color:var(--primary)}
-.logo span{color:var(--secondary)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{height:54px;width:auto}
+.logo em{font-style:normal;color:var(--secondary)}
+footer.site .logo em{color:var(--accent)}
+footer.site .logo img{height:64px}
+
 nav ul{display:flex;gap:30px;list-style:none;align-items:center}
 nav a{text-decoration:none;font-size:15px;font-weight:500}
 nav a:hover{color:var(--primary)}
@@ -52,8 +59,9 @@ nav a:hover{color:var(--primary)}
 .hero .btn:hover{background:#f6bb55}
 .hero .btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5);margin-left:10px}
 .hero .btn.ghost:hover{background:#fff;color:var(--primary)}
-.plate{aspect-ratio:1;max-width:460px;margin:auto;position:relative;width:100%}
-.plate svg{width:100%;height:100%}
+.plate{max-width:460px;margin:auto;width:100%;position:relative}
+.plate::before{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,rgba(239,165,44,.38),transparent 68%)}
+.plate img{position:relative;width:100%;height:auto;filter:drop-shadow(0 20px 28px rgba(0,0,0,.4))}
 .facts{display:flex;gap:40px;margin-top:44px;padding-top:26px;border-top:1px solid rgba(255,255,255,.2)}
 .facts b{display:block;font:600 2rem var(--serif);color:var(--accent)}
 .facts span{font-size:14px;color:#cdd5b4}
@@ -142,57 +150,133 @@ footer.site .logo{color:#fff}
 @media(max-width:540px){.grid4,.steps,form{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 
-.mhero{background:var(--primary);color:#f3f1e4;padding:72px 0 56px}
-.mhero h1{font-size:clamp(2.8rem,6vw,4.6rem);color:#fff;margin-bottom:12px}
-.mhero h1 em{color:var(--accent)}
-.mhero p{max-width:56ch;color:#dde3c8}
-.legend{display:flex;gap:22px;flex-wrap:wrap;margin-top:22px;font-size:14px;color:#dde3c8}
-.filter{position:sticky;top:72px;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
-.filter .wrap{display:flex;gap:6px;overflow-x:auto;align-items:center}
-.filter a{padding:16px 20px;text-decoration:none;font-weight:600;font-size:15px;color:var(--muted);white-space:nowrap;border-bottom:3px solid transparent}
-.filter a:hover,.filter a.cur{color:var(--primary);border-color:var(--primary)}
-.filter button{margin-left:auto;background:none;border:1px solid var(--line);padding:8px 16px;font:600 14px var(--sans);cursor:pointer;color:var(--primary);white-space:nowrap}
-.cz{padding:72px 0 8px;scroll-margin-top:130px}
-.chead{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px;padding-bottom:18px;border-bottom:2px solid var(--primary);margin-bottom:34px}
-.chead h2{margin:0}
-.chead p{color:var(--muted);max-width:50ch;margin-top:6px}
-.from{font:600 1.05rem var(--sans);color:var(--secondary);text-align:right}
-.from small{display:block;font:400 13px var(--sans);color:var(--muted)}
-.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 64px}
-.cat{margin-bottom:30px}
-.cat h3{font:600 .85rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--secondary);margin-bottom:10px}
-.item{padding:12px 0;border-bottom:1px dotted #b9b5a0}
-.item b{font:600 1.3rem var(--serif);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.item span{display:block;color:var(--muted);font-size:15px}
-.tag{font:600 11px var(--sans);padding:2px 7px;border-radius:2px;background:var(--sage);color:var(--primary);letter-spacing:.04em}
-.tag.s{background:#f9e3bd;color:var(--secondary)}
-.note{background:var(--sage);margin-top:72px;padding:56px 0;text-align:center}
-.note p{max-width:60ch;margin:10px auto 24px;color:var(--muted)}
-@media(max-width:900px){.cols{grid-template-columns:1fr}.filter{top:72px}.from{text-align:left}}
-@media print{header,.filter,.note .btn,footer.site{display:none}.mhero{background:none;color:#000;padding:0}.mhero h1,.mhero h1 em{color:#000}.cz{padding-top:24px;break-inside:avoid-page}}
+.qhero{background:var(--primary);color:#f3f1e4;padding:64px 0 52px}
+.qhero h1{font-size:clamp(2.6rem,6vw,4.4rem);color:#fff;margin-bottom:10px}
+.qhero h1 em{color:var(--accent)}
+.qhero p{max-width:58ch;color:#dde3c8}
+.qwrap{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;padding:56px 24px 96px;align-items:start}
+fieldset{border:0;border-top:2px solid var(--primary);padding:22px 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+legend{font:600 1.6rem var(--serif);color:var(--primary);padding-right:14px}
+legend small{font:400 14px var(--sans);color:var(--muted);margin-left:8px}
+fieldset .full{grid-column:1/-1}
+label{font-size:14px;font-weight:600;display:grid;gap:6px;align-content:start}
+input,select,textarea{font:400 16px var(--sans);padding:12px;border:1px solid #bdb9a6;background:#fff;border-radius:2px;width:100%;color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:var(--primary);outline:2px solid var(--accent);outline-offset:1px}
+textarea{min-height:110px;resize:vertical}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts label{display:inline-flex;font-weight:500;font-size:15px;cursor:pointer}
+.opts input{position:absolute;opacity:0;width:1px;height:1px}
+.opts span{display:inline-block;padding:10px 18px;border:1px solid #bdb9a6;background:#fff;border-radius:2px;transition:.15s}
+.opts input:checked+span{background:var(--primary);color:#fff;border-color:var(--primary)}
+.opts input:focus-visible+span{outline:3px solid var(--accent);outline-offset:2px}
+.opts span:hover{border-color:var(--primary)}
+.err{color:#a3261b;font-size:14px;min-height:20px;grid-column:1/-1}
+.side{position:sticky;top:96px;background:var(--sage);padding:30px;border-top:4px solid var(--accent)}
+.side h2{font-size:1.9rem;margin-bottom:14px}
+.side dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;font-size:15px;margin-bottom:18px}
+.side dt{color:var(--muted)}
+.side dd{text-align:right;font-weight:600}
+.est{background:var(--primary);color:#fff;padding:18px 20px;margin-bottom:18px}
+.est small{display:block;color:#dde3c8;font-size:13px}
+.est b{font:600 2rem var(--serif);color:var(--accent)}
+.side ol{padding-left:20px;font-size:14.5px;color:var(--muted)}
+.side li{margin-bottom:6px}
+.submit{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.ok{display:none;background:var(--sage);border-left:5px solid var(--primary);padding:30px;margin-top:20px}
+.ok.on{display:block}
+.ok h2{font-size:2rem}
+@media(max-width:900px){.qwrap{grid-template-columns:1fr;gap:28px}.side{position:static;order:-1}fieldset{grid-template-columns:1fr}}
 </style></head><body>
-<header><div class="wrap nav"><a class="logo" href="index.html">Casa <span>Noble</span></a>
+<header><div class="wrap nav"><a class="logo" href="index.html"><img src="casanoblerestaurantlogo.png" alt="" width="54" height="54"><span>Casa <em>Noble</em></span></a>
 <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
-<nav aria-label="Main"><ul><li><a href="index.html#cuisines">Cuisines</a></li><li><a href="index.html#services">Events</a></li><li><a href="index.html#packages">Packages</a></li><li><a href="menu.html" aria-current="page" style="color:var(--primary)">Menu</a></li><li><a class="btn" href="index.html#contact" style="padding:10px 20px;color:#fff">Get a quote</a></li></ul></nav></div></header>
+<nav aria-label="Main"><ul><li><a href="index.html#cuisines">Cuisines</a></li><li><a href="index.html#services">Events</a></li><li><a href="index.html#process">How it works</a></li><li><a href="index.html#packages">Packages</a></li><li><a class="btn" href="quote.html" aria-current="page" style="padding:10px 20px;color:#fff">Get a quote</a></li></ul></nav></div></header>
 <main>
-<section class="mhero" style="padding:72px 0 56px"><div class="wrap"><h1>Our <em>Menu</em></h1><p>Every dish is cooked fresh to order. Mix cuisines on one buffet or build a plated multi-course dinner. Our chefs can adjust any dish for allergies and diets.</p>
-<div class="legend"><span><span class="tag">Vegetarian</span> meat-free</span><span><span class="tag s">Spicy</span> contains chili</span></div></div></section>
-<div class="filter"><div class="wrap"><a href="#filipino">Filipino</a><a href="#french">French</a><a href="#asian">Asian</a><a href="#american">American</a><button onclick="window.print()">Print menu</button></div></div>
-<section class="cz wrap" id="filipino"><div class="chead"><div><h2>Filipino</h2><p>Fiesta classics and regional favorites, made the way families serve them.</p></div><div class="from">Buffet from ₱650 per guest<small>Minimum 30 guests</small></div></div><div class="cols"><div class="cat"><h3>Starters</h3><div class="item"><b>Lumpiang Shanghai</b><span>Crisp pork spring rolls with sweet chili dip</span></div><div class="item"><b>Kinilaw na Tanigue<span class="tag s">Spicy</span></b><span>Fresh fish cured in coconut vinegar and calamansi</span></div><div class="item"><b>Ukoy</b><span>Shrimp and vegetable fritters with spiced vinegar</span></div></div><div class="cat"><h3>Mains</h3><div class="item"><b>Lechon Belly Roll</b><span>Crisp skin, herbed pork, liver sauce on the side</span></div><div class="item"><b>Beef Kaldereta<span class="tag s">Spicy</span></b><span>Slow-braised beef in tomato and liver spread</span></div><div class="item"><b>Chicken Adobo Flakes</b><span>Soy-vinegar glaze, served over garlic rice</span></div><div class="item"><b>Bicol Express<span class="tag s">Spicy</span></b><span>Pork simmered in coconut milk and chili</span></div></div><div class="cat"><h3>Sides & Noodles</h3><div class="item"><b>Pancit Canton</b><span>Stir-fried noodles with chicken, shrimp and vegetables</span></div><div class="item"><b>Laing<span class="tag">Vegetarian</span></b><span>Taro leaves in coconut cream</span></div><div class="item"><b>Garlic Fried Rice</b><span>Toasted garlic, steamed rice</span></div></div><div class="cat"><h3>Desserts</h3><div class="item"><b>Leche Flan</b><span>Silky caramel custard</span></div><div class="item"><b>Buko Pandan<span class="tag">Vegetarian</span></b><span>Young coconut, pandan jelly, cream</span></div><div class="item"><b>Halo-Halo Station</b><span>Shaved ice with sweet toppings, made live</span></div></div></div></section>
-<section class="cz wrap" id="french"><div class="chead"><div><h2>French</h2><p>Refined plated courses and elegant cocktail canapés.</p></div><div class="from">Buffet from ₱1,400 per guest<small>Minimum 30 guests</small></div></div><div class="cols"><div class="cat"><h3>Starters</h3><div class="item"><b>French Onion Soup</b><span>Caramelized onions, beef broth, gruyère crouton</span></div><div class="item"><b>Smoked Salmon Blini</b><span>Crème fraîche and dill</span></div><div class="item"><b>Gougères<span class="tag">Vegetarian</span></b><span>Warm cheese puffs</span></div></div><div class="cat"><h3>Mains</h3><div class="item"><b>Coq au Vin</b><span>Chicken braised in red wine with mushrooms</span></div><div class="item"><b>Beef Bourguignon</b><span>Slow-cooked beef, carrots and pearl onions</span></div><div class="item"><b>Duck Confit</b><span>Crisp-skinned leg with potato gratin</span></div><div class="item"><b>Ratatouille Tartlet<span class="tag">Vegetarian</span></b><span>Roasted vegetables, herbed goat cheese</span></div></div><div class="cat"><h3>Sides</h3><div class="item"><b>Pommes Dauphinoise<span class="tag">Vegetarian</span></b><span>Layered potatoes baked in cream</span></div><div class="item"><b>Haricots Verts<span class="tag">Vegetarian</span></b><span>Green beans with shallot butter</span></div><div class="item"><b>Mixed Green Salad<span class="tag">Vegetarian</span></b><span>Dijon vinaigrette</span></div></div><div class="cat"><h3>Desserts</h3><div class="item"><b>Crème Brûlée</b><span>Vanilla custard with a burnt sugar crust</span></div><div class="item"><b>Macaron Tower</b><span>Assorted flavors, tiered display</span></div><div class="item"><b>Tarte Tatin</b><span>Caramelized apple tart with vanilla cream</span></div></div></div></section>
-<section class="cz wrap" id="asian"><div class="chead"><div><h2>Asian</h2><p>Japanese, Chinese, Korean and Thai dishes for shared tables.</p></div><div class="from">Buffet from ₱850 per guest<small>Minimum 30 guests</small></div></div><div class="cols"><div class="cat"><h3>Starters</h3><div class="item"><b>Dim Sum Selection</b><span>Siomai, har gow, bao and spring rolls</span></div><div class="item"><b>Edamame<span class="tag">Vegetarian</span></b><span>Sea salt or garlic chili</span></div><div class="item"><b>Gyoza</b><span>Pan-fried pork dumplings with ponzu</span></div></div><div class="cat"><h3>Mains</h3><div class="item"><b>Sushi & Maki Platter</b><span>Salmon, tuna, California and tempura rolls</span></div><div class="item"><b>Peking-Style Roast Duck</b><span>Carved on site with pancakes and hoisin</span></div><div class="item"><b>Korean Bulgogi</b><span>Marinated beef with kimchi and rice</span></div><div class="item"><b>Thai Green Curry<span class="tag s">Spicy</span></b><span>Coconut curry with chicken or vegetables</span></div></div><div class="cat"><h3>Sides & Noodles</h3><div class="item"><b>Yangzhou Fried Rice</b><span>Egg, shrimp, char siu and scallion</span></div><div class="item"><b>Stir-Fried Greens</b><span>Garlic and oyster sauce</span></div><div class="item"><b>Pad Thai<span class="tag s">Spicy</span></b><span>Rice noodles, peanuts, lime</span></div></div><div class="cat"><h3>Desserts</h3><div class="item"><b>Mango Sticky Rice<span class="tag">Vegetarian</span></b><span>Coconut cream, sesame</span></div><div class="item"><b>Matcha Cheesecake<span class="tag">Vegetarian</span></b><span>Green tea, biscuit base</span></div><div class="item"><b>Mochi Assortment<span class="tag">Vegetarian</span></b><span>Soft rice cakes, assorted fillings</span></div></div></div></section>
-<section class="cz wrap" id="american"><div class="chead"><div><h2>American</h2><p>Smoky, hearty comfort food that works for any crowd.</p></div><div class="from">Buffet from ₱750 per guest<small>Minimum 30 guests</small></div></div><div class="cols"><div class="cat"><h3>Starters</h3><div class="item"><b>Buffalo Wings<span class="tag s">Spicy</span></b><span>Tossed in hot sauce, blue cheese dip</span></div><div class="item"><b>Spinach Artichoke Dip<span class="tag">Vegetarian</span></b><span>Served with toasted bread and chips</span></div><div class="item"><b>Mini Crab Cakes</b><span>Lemon aioli</span></div></div><div class="cat"><h3>Mains</h3><div class="item"><b>Slow-Smoked BBQ Ribs</b><span>Hickory-smoked pork ribs, house sauce</span></div><div class="item"><b>Buttermilk Fried Chicken</b><span>Crisp and juicy, with honey butter biscuits</span></div><div class="item"><b>Slider Bar</b><span>Beef, chicken and plant-based mini burgers</span></div><div class="item"><b>Roast Turkey Breast</b><span>Herb butter, pan gravy</span></div></div><div class="cat"><h3>Sides</h3><div class="item"><b>Mac & Cheese<span class="tag">Vegetarian</span></b><span>Three-cheese baked pasta</span></div><div class="item"><b>Coleslaw<span class="tag">Vegetarian</span></b><span>Creamy cabbage and carrot</span></div><div class="item"><b>Cornbread<span class="tag">Vegetarian</span></b><span>Served with whipped honey butter</span></div></div><div class="cat"><h3>Desserts</h3><div class="item"><b>Apple Pie<span class="tag">Vegetarian</span></b><span>Warm, with vanilla cream</span></div><div class="item"><b>Brownie Bites<span class="tag">Vegetarian</span></b><span>Dark chocolate and walnut</span></div><div class="item"><b>New York Cheesecake<span class="tag">Vegetarian</span></b><span>Berry compote</span></div></div></div></section>
+<section class="qhero"><div class="wrap"><h1>Request a <em>quote</em></h1><p>Tell us about your event and we will send a custom menu and price within one business day. There is no obligation, and your date is only held once you confirm.</p></div></section>
+<div class="wrap qwrap">
+<form id="qf" novalidate>
+<fieldset><legend>Your details</legend>
+<label>Full name<input name="name" required autocomplete="name"></label>
+<label>Mobile number<input name="phone" type="tel" required autocomplete="tel" placeholder="+63 9XX XXX XXXX"></label>
+<label class="full">Email<input name="email" type="email" required autocomplete="email"></label></fieldset>
 
-<section class="note"><div class="wrap"><h2>Don't see your favorite?</h2><p>We take custom requests, halal and vegan menus, and live stations. Tell us about your event and we will build a menu and quote.</p><a class="btn" href="index.html#contact">Request a quote</a></div></section>
+<fieldset><legend>The event</legend>
+<label>Event type<select name="event" id="event"><option>Wedding</option><option>Corporate event</option><option>Birthday or debut</option><option>Baptism or family gathering</option><option>Private dinner</option><option>Other</option></select></label>
+<label>Event date<input name="date" id="date" type="date" required></label>
+<label>Start time<input name="time" type="time"></label>
+<label>Number of guests<input name="guests" id="guests" type="number" min="10" max="800" required placeholder="e.g. 120"></label>
+<label class="full">Venue or address<input name="venue" placeholder="Venue name, city"></label></fieldset>
+
+<fieldset><legend>Cuisine<small>Choose one or mix several</small></legend>
+<div class="full"><div class="opts"><label><input type="checkbox" name="cuisine" value="Filipino"><span>Filipino</span></label><label><input type="checkbox" name="cuisine" value="French"><span>French</span></label><label><input type="checkbox" name="cuisine" value="Asian"><span>Asian</span></label><label><input type="checkbox" name="cuisine" value="American"><span>American</span></label></div></div></fieldset>
+
+<fieldset><legend>Service style</legend>
+<div class="full"><div class="opts"><label><input type="radio" name="style" value="Buffet" checked><span>Buffet</span></label><label><input type="radio" name="style" value="Plated dinner"><span>Plated dinner</span></label><label><input type="radio" name="style" value="Cocktail &amp; stations"><span>Cocktail &amp; stations</span></label><label><input type="radio" name="style" value="Boxed meals"><span>Boxed meals</span></label></div></div></fieldset>
+
+<fieldset><legend>Extras<small>Optional</small></legend>
+<div class="full"><div class="opts" style="margin-bottom:18px"><label><input type="checkbox" name="diet" value="Vegetarian"><span>Vegetarian</span></label><label><input type="checkbox" name="diet" value="Vegan"><span>Vegan</span></label><label><input type="checkbox" name="diet" value="Halal"><span>Halal</span></label><label><input type="checkbox" name="diet" value="Gluten-free"><span>Gluten-free</span></label><label><input type="checkbox" name="diet" value="Nut allergy"><span>Nut allergy</span></label></div>
+<div class="opts"><label><input type="checkbox" name="addon" value="Tasting session"><span>Tasting session</span></label><label><input type="checkbox" name="addon" value="Table styling"><span>Table styling</span></label><label><input type="checkbox" name="addon" value="Tableware rental"><span>Tableware rental</span></label><label><input type="checkbox" name="addon" value="Extra servers"><span>Extra servers</span></label><label><input type="checkbox" name="addon" value="Live carving station"><span>Live carving station</span></label></div></div>
+<label>Budget per guest<select name="budget"><option>Not sure yet</option><option>Under ₱700</option><option>₱700 to ₱1,000</option><option>₱1,000 to ₱1,500</option><option>₱1,500 and above</option></select></label>
+<label>How did you hear about us?<select name="source"><option>Facebook or Instagram</option><option>Friend or family</option><option>Past event</option><option>Google search</option><option>Other</option></select></label>
+<label class="full">Anything else we should know?<textarea name="message" placeholder="Menu ideas, themes, allergies, setup details"></textarea></label></fieldset>
+
+<div class="err" id="err" role="alert"></div>
+<div class="submit"><button class="btn" type="submit">Send quote request</button><span style="font-size:14px;color:var(--muted)">We reply within one business day.</span></div>
+<div class="ok" id="ok" role="status" tabindex="-1"><h2>Thank you!</h2><p id="okmsg">Your request is ready. If your email app opened, press Send to finish. We will contact you within one business day.</p></div>
+</form>
+
+<aside class="side" aria-label="Quote summary"><h2>Your quote</h2>
+<dl><dt>Event</dt><dd id="s-event">Wedding</dd><dt>Date</dt><dd id="s-date">Not set</dd><dt>Guests</dt><dd id="s-guests">Not set</dd><dt>Cuisine</dt><dd id="s-cuisine">Filipino</dd><dt>Service</dt><dd id="s-style">Buffet</dd></dl>
+<div class="est"><small>Estimated starting total</small><b id="est">Enter guest count</b><small id="estpp"></small></div>
+<p style="font-size:13.5px;color:var(--muted);margin-bottom:16px">This is a rough guide only. The final price depends on your menu, venue, date and extras.</p>
+<ol><li>We review your request.</li><li>You get a custom menu and quote.</li><li>Book a tasting and confirm with a deposit.</li></ol></aside>
+</div>
 </main>
-<footer class="site"><div class="wrap"><a class="logo" href="index.html">Casa Noble</a><span>Filipino · French · Asian · American catering</span><span>© <span id="yr">2026</span> Casa Noble. All rights reserved.</span></div></footer>
+<footer class="site"><div class="wrap"><a class="logo" href="index.html"><img src="logo.webp" alt="" width="64" height="64"><span>Casa <em>Noble</em></span></a><span>Filipino · French · Asian · American catering</span><span>© <span id="yr">2026</span> Casa Noble. All rights reserved.</span></div></footer>
 <script>
 (function(){
+var ENDPOINT='';            // Optional: paste a Formspree / Web3Forms URL to receive requests as emails.
+var TO='hello@casanoble.example';
+var RATE={Filipino:650,French:1400,Asian:850,American:750},MULT={'Buffet':1,'Plated dinner':1.35,'Cocktail & stations':.9,'Boxed meals':.75};
+var f=document.getElementById('qf'),$=function(i){return document.getElementById(i)};
+function vals(n){return [].map.call(f.querySelectorAll('[name='+n+']:checked'),function(x){return x.value})}
+function fmt(n){return '\u20B1'+(Math.round(n/100)*100).toLocaleString('en-PH')}
+function upd(){
+  var c=vals('cuisine'),st=vals('style')[0]||'Buffet',g=+$('guests').value;
+  $('s-event').textContent=$('event').value;
+  $('s-date').textContent=$('date').value?new Date($('date').value+'T00:00').toLocaleDateString('en-PH',{year:'numeric',month:'short',day:'numeric'}):'Not set';
+  $('s-guests').textContent=g||'Not set';
+  $('s-cuisine').textContent=c.length?c.join(', '):'None selected';
+  $('s-style').textContent=st;
+  if(g>=10&&c.length){
+    var avg=c.reduce(function(a,k){return a+RATE[k]},0)/c.length*(MULT[st.replace('&amp;','&')]||1)*(c.length>1?1.1:1);
+    $('est').textContent=fmt(avg*g);$('estpp').textContent='about '+fmt(avg)+' per guest';
+  }else{$('est').textContent='Enter guest count';$('estpp').textContent='';}
+}
+f.addEventListener('input',upd);f.addEventListener('change',upd);
+$('date').min=new Date().toISOString().slice(0,10);
+f.addEventListener('submit',function(e){
+  e.preventDefault();var er=$('err');er.textContent='';
+  if(!f.checkValidity()){f.reportValidity();return;}
+  if(!vals('cuisine').length){er.textContent='Please choose at least one cuisine.';return;}
+  var d=new FormData(f),lines=[
+   'Name: '+d.get('name'),'Phone: '+d.get('phone'),'Email: '+d.get('email'),'',
+   'Event: '+d.get('event'),'Date: '+d.get('date')+' '+(d.get('time')||''),'Guests: '+d.get('guests'),'Venue: '+d.get('venue'),'',
+   'Cuisine: '+vals('cuisine').join(', '),'Service: '+vals('style')[0],'Dietary: '+(vals('diet').join(', ')||'None'),
+   'Add-ons: '+(vals('addon').join(', ')||'None'),'Budget per guest: '+d.get('budget'),'Heard about us: '+d.get('source'),
+   'Estimate shown: '+$('est').textContent,'','Notes: '+(d.get('message')||'')];
+  var text=lines.join('\n'),ok=$('ok');
+  function done(m){if(m)$('okmsg').textContent=m;ok.classList.add('on');ok.focus();ok.scrollIntoView({behavior:'smooth',block:'center'});}
+  if(ENDPOINT){
+    fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(d))})
+     .then(function(r){if(!r.ok)throw 0;f.reset();upd();done('Your request has been sent. We will contact you within one business day.')})
+     .catch(function(){er.textContent='Sorry, something went wrong. Please try again or call us.'});
+  }else{
+    location.href='mailto:'+TO+'?subject='+encodeURIComponent('Quote request: '+d.get('event')+' on '+d.get('date'))+'&body='+encodeURIComponent(text);
+    done();
+  }
+});
 var b=document.querySelector('.menu-btn'),u=document.querySelector('nav ul');
-b.addEventListener('click',function(){var o=u.classList.toggle('open');b.setAttribute('aria-expanded',o);});
-document.getElementById('yr').textContent=new Date().getFullYear();
-var L=document.querySelectorAll('.filter a');
-if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){L.forEach(function(a){a.classList.toggle('cur',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-30% 0px -60% 0px'});
-document.querySelectorAll('.cz').forEach(function(s){io.observe(s)});}
+b.addEventListener('click',function(){var o=u.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+$('yr').textContent=new Date().getFullYear();upd();
 })();
 </script></body></html>
