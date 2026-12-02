@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Client Intake Form</title>
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--text:#1d1d1f;--muted:#6b6b70;--line:#dcdad4;--accent:#2f5d50;--accent-t:#fff;--chip:#eef2ef;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151716;--card:#1f2221;--text:#f1f1ee;--muted:#a0a39f;--line:#363a38;--accent:#7fc4ae;--accent-t:#102019;--chip:#2a2f2d}}
+:root[data-theme="dark"]{--bg:#151716;--card:#1f2221;--text:#f1f1ee;--muted:#a0a39f;--line:#363a38;--accent:#7fc4ae;--accent-t:#102019;--chip:#2a2f2d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.7rem;margin:8px 0 4px}
+.sub{color:var(--muted);margin:0 0 24px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+h2{font-size:1.1rem;margin:0 0 14px;color:var(--accent)}
+label.q,.q{display:block;font-weight:600;margin:16px 0 4px}
+.q:first-of-type{margin-top:0}
+.hint{color:var(--muted);font-size:.88rem;margin:0 0 6px}
+input[type=text],input[type=email],textarea,input[type=file]{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font:inherit}
+textarea{min-height:84px;resize:vertical}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--chip);cursor:pointer}
+.opts.stack{flex-direction:column}.opts.stack label{border-radius:10px}
+.inline{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:.95rem}
+button{font:inherit;font-weight:600;border:0;border-radius:10px;padding:12px 22px;background:var(--accent);color:var(--accent-t);cursor:pointer}
+button.alt{background:var(--chip);color:var(--text);border:1px solid var(--line)}
+.note{background:var(--chip);border-radius:8px;padding:10px 12px;font-size:.9rem;margin-top:8px}
+#done{display:none;text-align:center;padding:36px 20px}
+#done h2{font-size:1.5rem;color:var(--text)}
+#out{width:100%;margin-top:14px;font-size:.8rem;min-height:140px;text-align:left}
+</style>
+</head>
+<body>
+<main>
+<div id="formWrap">
+<h1>Client Intake Form</h1>
+<p class="sub">A few quick answers and we’ll build your brand, social, decks and swag from them. Takes about 10 minutes.</p>
+
+<form id="f">
+<section>
+<h2>1. Your core profile</h2>
+<p class="hint">These answers feed almost every deliverable, so take your time here.</p>
+<label class="q" for="name">Full name</label><input type="text" id="name" name="Full name" required>
+<label class="q" for="headshot">Headshot</label><input type="file" id="headshot" name="Headshot" accept="image/*">
+<label class="q" for="bio">Your story / bio</label><textarea id="bio" name="Story / bio"></textarea>
+<label class="q" for="topics">Topics and framework</label><textarea id="topics" name="Topics and framework"></textarea>
+<label class="q" for="testi">Testimonials</label><textarea id="testi" name="Testimonials"></textarea>
+<div class="q">Audience types you speak to</div><input type="text" name="Audience types" aria-label="Audience types">
+<label class="q" for="contact">Booking contact (email or phone)</label><input type="text" id="contact" name="Booking contact">
+</section>
+
+<section>
+<h2>2. Branding Kit</h2>
+<label class="q" for="logo">Upload your current logo files, if any</label><input type="file" id="logo" name="Logo files" multiple>
+<label class="q" for="colors">Brand colors you like</label>
+<input type="text" id="colors" name="Brand colors" placeholder="e.g. navy and gold">
+<label class="inline"><input type="checkbox" name="Colors: pick for me" value="Yes"> Pick for me</label>
+<div class="q">Your brand’s feel</div><p class="hint">Tap up to 3.</p>
+<div class="opts" id="feel">
+<label><input type="checkbox" name="Brand feel" value="Bold"> Bold</label>
+<label><input type="checkbox" name="Brand feel" value="Energetic"> Energetic</label>
+<label><input type="checkbox" name="Brand feel" value="Calm"> Calm</label>
+<label><input type="checkbox" name="Brand feel" value="Premium"> Premium</label>
+<label><input type="checkbox" name="Brand feel" value="Friendly"> Friendly</label>
+<label><input type="checkbox" name="Brand feel" value="Inspirational"> Inspirational</label>
+</div>
+</section>
+
+<section>
+<h2>3. Social Media Pack / LinkedIn</h2>
+<label class="q" for="quote">A favorite quote from your talk <span class="hint">(optional)</span></label>
+<p class="hint">Leave blank and we’ll pull one from your talk.</p>
+<textarea id="quote" name="Favorite quote"></textarea>
+<div class="q">For LinkedIn profile changes</div>
+<div class="opts stack">
+<label><input type="radio" name="LinkedIn updates" value="Send me the text to paste"> We send you the text to paste</label>
+<label><input type="radio" name="LinkedIn updates" value="Update it together on a quick call"> Update it with me on a quick call</label>
+</div>
+<div class="note">Please never share passwords in this form.</div>
+</section>
+
+<section>
+<h2>4. Presentation Deck</h2>
+<label class="q" for="slides">Upload your current slides or outline</label><input type="file" id="slides" name="Slides or outline" multiple>
+<label class="q" for="len">How long is the talk?</label><input type="text" id="len" name="Talk length" placeholder="e.g. 45 minutes">
+</section>
+
+<section>
+<h2>5. Proposal Deck</h2>
+<label class="q" for="events">What types of events do you want to pitch?</label><textarea id="events" name="Event types to pitch"></textarea>
+<label class="q" for="fee">Your speaking fee</label>
+<input type="text" id="fee" name="Speaking fee" placeholder="e.g. $5,000">
+<label class="inline"><input type="checkbox" name="Fee: on request" value="Yes"> On request</label>
+</section>
+
+<section>
+<h2>6. Swag Setup</h2>
+<div class="q">Which items?</div>
+<div class="opts">
+<label><input type="checkbox" name="Swag items" value="Hoodie"> Hoodie</label>
+<label><input type="checkbox" name="Swag items" value="Hat"> Hat</label>
+<label><input type="checkbox" name="Swag items" value="Water bottle"> Water bottle</label>
+</div>
+<div class="q">Do you already have a Printful account?</div>
+<div class="opts stack">
+<label><input type="radio" name="Printful account" value="Yes"> Yes</label>
+<label><input type="radio" name="Printful account" value="Set one up for me"> No, set one up for me</label>
+</div>
+</section>
+
+<section>
+<h2>7. Monthly outreach</h2>
+<label class="q" for="regions">Regions or locations you’ll travel to</label><textarea id="regions" name="Travel regions"></textarea>
+<label class="q" for="range">Fee range</label><input type="text" id="range" name="Fee range">
+<label class="q" for="pod">Podcast topics you’d like to talk about</label><textarea id="pod" name="Podcast topics"></textarea>
+</section>
+
+<button type="submit">Submit</button>
+</form>
+</div>
+
+<section id="done">
+<h2>Thank you!</h2>
+<p>Your first drafts will be ready within <strong>[X]</strong> business days. You’ll get one review round to request changes before we finalize.</p>
+<button class="alt" id="copy" type="button">Copy my answers</button>
+<textarea id="out" readonly></textarea>
+</section>
+</main>
+<script>
+const f=document.getElementById('f');
+f.addEventListener('change',e=>{
+  if(e.target.name==='Brand feel'&&document.querySelectorAll('[name="Brand feel"]:checked').length>3){e.target.checked=false;}
+});
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const d={};
+  for(const [k,v] of new FormData(f)){
+    const val=v instanceof File?(v.name?v.name+' (file)':''):v;
+    if(!val)continue;
+    d[k]=d[k]?d[k]+', '+val:val;
+  }
+  document.getElementById('out').value=Object.entries(d).map(([k,v])=>k+': '+v).join('\n');
+  document.getElementById('formWrap').style.display='none';
+  const done=document.getElementById('done');done.style.display='block';
+  window.scrollTo(0,0);
+});
+document.getElementById('copy').addEventListener('click',()=>{
+  const o=document.getElementById('out');o.select();
+  try{navigator.clipboard.writeText(o.value)}catch(err){document.execCommand('copy')}
+});
+</script>
+</body>
+</html>
